@@ -28,5 +28,6 @@
     <PackageReference Include="ppy.osu.Framework" Version="2021.1227.0">
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
+    <PackageReference Include="SixLabors.ImageSharp" Version="2.1.11" />
   </ItemGroup>
 </Project>
